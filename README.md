@@ -4,8 +4,8 @@
 
 Currently enjoying **University Life** 📚 (just finished my midterms) — trying to keep building and learning.
 
-- 💻 Building my own projects alongside learning (check out my repos)
-- 🧠 Passionate about Artificial Intelligence, Machine Learning, and solving real problems
+- Building my own projects alongside learning (check out my repos)
+- Passionate about Artificial Intelligence, Machine Learning, and solving real problems
 - 🌱 Just going through life . . .
 
 ---
